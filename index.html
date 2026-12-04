@@ -167,38 +167,38 @@ pre{white-space:pre-wrap;font:14px/1.5 Montserrat,sans-serif;background:var(--bg
 <div class="toast" id="toast">Copiado ✓</div>
 <script>/* Tabelas comerciais vigentes — atualizar todo mês.
    Condição padrão: ent = % entrada, qR = nº de reforços, ref = % total dos reforços,
-   ch = % saldo chaves, entrega = mês de conclusão (mensais vão até o mês anterior). */
+   ch = % saldo chaves, mM = nº de mensais da tabela, entrega = mês de conclusão. */
 window.TABELAS = {
   maia: {
-    nome: 'Maia63', vig: 'Novembro/2026', entrega: '2028-12',
-    ent: 10, qR: 2, ref: 20, ch: 60, maxM: 0,
+    nome: 'Maia63', vig: 'Dezembro/2026', entrega: '2028-12',
+    ent: 10, qR: 2, ref: 20, ch: 60, mM: 24, maxM: 0,
     vaga: 50000, hobby: 15000,
     obs: 'Saldo devedor (parcelas + reforços + saldo para chaves) corrigido mensalmente pela variação positiva do CUB2006/SC; após a entrega, pela variação positiva do IGPM + 1%. Valores e condições podem ser alterados sem aviso prévio.',
     units: [
-      { n: '1302', pos: 'Norte/Leste', val: 895583.94, priv: '74,86 m²', tot: '144,51 m²' },
-      { n: '1902', pos: 'Norte/Leste', val: 934440.73, priv: '74,86 m²', tot: '144,51 m²' }
+      { n: '1302', pos: 'Norte/Leste', val: 899076.72, priv: '74,86 m²', tot: '144,51 m²' },
+      { n: '1902', pos: 'Norte/Leste', val: 938085.05, priv: '74,86 m²', tot: '144,51 m²' }
     ]
   },
   ouse: {
-    nome: 'Ouse', vig: 'Novembro/2026', entrega: '2030-07',
-    ent: 10, qR: 4, ref: 20, ch: 50, maxM: 60,
+    nome: 'Ouse', vig: 'Dezembro/2026', entrega: '2030-07',
+    ent: 10, qR: 4, ref: 20, ch: 50, mM: 43, maxM: 60,
     vaga: 60000, hobby: 15000,
     obs: 'Saldo devedor (parcelas + reforços + saldo para chaves) corrigido mensalmente pela variação positiva do CUB2006/SC; após a entrega, pela variação positiva do IGPM + 1%. Prazo máximo de parcelamento direto com a construtora: 60 meses. Valores e condições podem ser alterados sem aviso prévio.',
     units: [
-      { n: '603', pos: 'Oeste/Leste', val: 983470.46, priv: '135,72 m²', tot: '224,71 m²', nota: 'Com duas vagas de garagem' },
-      { n: '1403', pos: 'Oeste/Leste', val: 855961.18, priv: '71,86 m²', tot: '137,92 m²' },
-      { n: '1601', pos: 'Norte/Oeste', val: 942812.50, priv: '73,44 m²', tot: '140,60 m²' },
-      { n: '1602', pos: 'Norte/Leste', val: 967268.33, priv: '71,66 m²', tot: '137,54 m²' },
-      { n: '1603', pos: 'Oeste/Leste', val: 877492.59, priv: '71,86 m²', tot: '137,92 m²' },
-      { n: '1701', pos: 'Norte/Oeste', val: 948645.24, priv: '73,44 m²', tot: '140,60 m²' },
-      { n: '1702', pos: 'Norte/Leste', val: 973262.17, priv: '71,66 m²', tot: '137,54 m²' },
-      { n: '1703', pos: 'Oeste/Leste', val: 882829.07, priv: '71,86 m²', tot: '137,92 m²' },
-      { n: '1801', pos: 'Norte/Oeste', val: 959713.07, priv: '73,44 m²', tot: '140,60 m²' },
-      { n: '1802', pos: 'Norte/Leste', val: 984567.57, priv: '71,66 m²', tot: '137,54 m²' },
-      { n: '1803', pos: 'Oeste/Leste', val: 893168.78, priv: '71,86 m²', tot: '137,92 m²' },
-      { n: '2001', pos: 'Norte/Oeste', val: 985420.05, priv: '73,44 m²', tot: '140,60 m²' },
-      { n: '2002', pos: 'Norte/Leste', val: 1008983.79, priv: '71,66 m²', tot: '137,54 m²' },
-      { n: '2003', pos: 'Oeste/Leste', val: 906687.89, priv: '71,86 m²', tot: '137,92 m²' }
+      { n: '603', pos: 'Oeste/Leste', val: 987305.99, priv: '135,72 m²', tot: '224,71 m²', nota: 'Com duas vagas de garagem' },
+      { n: '1403', pos: 'Oeste/Leste', val: 859299.43, priv: '71,86 m²', tot: '137,92 m²' },
+      { n: '1601', pos: 'Norte/Oeste', val: 946489.47, priv: '73,44 m²', tot: '140,60 m²' },
+      { n: '1602', pos: 'Norte/Leste', val: 971040.68, priv: '71,66 m²', tot: '137,54 m²' },
+      { n: '1603', pos: 'Oeste/Leste', val: 880914.81, priv: '71,86 m²', tot: '137,92 m²' },
+      { n: '1701', pos: 'Norte/Oeste', val: 952344.96, priv: '73,44 m²', tot: '140,60 m²' },
+      { n: '1702', pos: 'Norte/Leste', val: 977057.89, priv: '71,66 m²', tot: '137,54 m²' },
+      { n: '1703', pos: 'Oeste/Leste', val: 886272.10, priv: '71,86 m²', tot: '137,92 m²' },
+      { n: '1801', pos: 'Norte/Oeste', val: 963455.95, priv: '73,44 m²', tot: '140,60 m²' },
+      { n: '1802', pos: 'Norte/Leste', val: 988407.38, priv: '71,66 m²', tot: '137,54 m²' },
+      { n: '1803', pos: 'Oeste/Leste', val: 896652.14, priv: '71,86 m²', tot: '137,92 m²' },
+      { n: '2001', pos: 'Norte/Oeste', val: 989263.19, priv: '73,44 m²', tot: '140,60 m²' },
+      { n: '2002', pos: 'Norte/Leste', val: 1012918.83, priv: '71,66 m²', tot: '137,54 m²' },
+      { n: '2003', pos: 'Oeste/Leste', val: 910223.97, priv: '71,86 m²', tot: '137,92 m²' }
     ]
   }
 };
@@ -755,7 +755,7 @@ const U=()=>E().units.find(u=>u.n===S.un)||E().units[0];
 const save=()=>{try{const{fone,valid,nota,...K}=S;localStorage.setItem('avira-prop3',JSON.stringify(K))}catch(e){}};
 
 function refAuto(){const i=S.qtdR?Math.max(1,Math.floor(S.qtdM/S.qtdR)):12;S.refInt=i;S.ref1=addM(S.inicio,i-1)}
-function padrao(){const e=E();S.desc=0;S.entParc='1';S.inicio=nextM;S.qtdM=Math.max(0,diff(S.inicio,e.entrega));S.qtdR=e.qR;
+function padrao(){const e=E();S.desc=0;S.entParc='1';S.inicio=nextM;S.qtdM=e.mM||Math.max(0,diff(S.inicio,e.entrega)+1);S.qtdR=e.qR;
   S.pE=e.ent;S.pR=e.ref;S.pC=e.ch;S.pM=Math.max(0,100-e.ent-e.ref-e.ch);refAuto()}
 if(S.inicio<nextM||!S.qtdM&&!S.qtdR)padrao();
 if(!E().units.some(u=>u.n===S.un))S.un=E().units[0].n;
@@ -789,7 +789,7 @@ function fill(skip){
   if(skip!=='mV')$('mV').value=fmtIn(c.mEach);if(skip!=='rV')$('rV').value=fmtIn(c.rEach);
   if(skip!=='desc')$('desc').value=pIn(S.desc);if(skip!=='descV')$('descV').value=fmtIn(c.tab-c.fin);
   const mo=(a,b,cur)=>{const o=[];for(let m=a;m<=b;m=addM(m,1))o.push(m);if(cur&&!o.includes(cur))o.push(cur);o.sort();return o.map(m=>`<option value="${m}">${lab(m)}</option>`).join('')};
-  const fimO=addM(E().entrega,-1);
+  const fimO=E().entrega;
   $('inicio').innerHTML=mo(nextM,fimO,S.inicio);$('inicio').value=S.inicio;
   $('ref1').innerHTML=mo(nextM,fimO,S.ref1);$('ref1').value=S.ref1;
   $('entParc').value=S.entParc;
@@ -823,8 +823,8 @@ function render(skip){
   if(S.pM>0.004&&!c.qM)w.push('Informe o nº de mensais.');
   if(S.pR>0.004&&!c.qR)w.push('Informe o nº de reforços.');
   if(c.e.maxM&&c.qM>c.e.maxM)w.push(`Parcelamento direto máximo do ${c.e.nome}: ${c.e.maxM} meses.`);
-  if(c.qM&&c.fimM>=c.e.entrega)w.push(`As mensais passam da conclusão da obra (${lab(c.e.entrega)}).`);
-  if(c.rDates.some(d=>d>=c.e.entrega))w.push(`Algum reforço cai depois da conclusão (${lab(c.e.entrega)}).`);
+  if(c.qM&&c.fimM>c.e.entrega)w.push(`As mensais passam da conclusão da obra (${lab(c.e.entrega)}).`);
+  if(c.rDates.some(d=>d>c.e.entrega))w.push(`Algum reforço cai depois da conclusão (${lab(c.e.entrega)}).`);
   $('rWarn').textContent=w.join(' ');$('rWarn').classList.toggle('on',w.length>0);
   $('unInfo').textContent=`Área privativa ${c.u.priv} · total c/ 1 vaga ${c.u.tot}`+(c.u.nota?` · ${c.u.nota}`:'');
   $('txt').textContent=texto(c,rp);
@@ -906,7 +906,7 @@ $('qtdR').addEventListener('input',e=>{const c=calc(),pre=c.rEach;S.qtdR=Math.ma
   setPct('pR',S.qtdR&&c.fin?S.qtdR*pre/c.fin*100:0);refAuto();render('qtdR')});
 $('refInt').addEventListener('input',e=>{S.refInt=Math.max(1,Math.round(num(e.target.value))||1);render('refInt')});
 $('ref1').addEventListener('change',e=>{if(e.target.value){S.ref1=e.target.value;render()}});
-$('inicio').addEventListener('change',e=>{if(!e.target.value)return;S.inicio=e.target.value;S.qtdM=Math.max(0,diff(S.inicio,E().entrega));refAuto();render()});
+$('inicio').addEventListener('change',e=>{if(!e.target.value)return;S.inicio=e.target.value;S.qtdM=Math.max(0,diff(S.inicio,E().entrega)+1);refAuto();render()});
 $('entParc').addEventListener('change',e=>{S.entParc=e.target.value;render()});
 for(const k of ['cliente','corNome','corImob','resp','cargo','fone'])$(k).addEventListener('input',e=>{S[k]=e.target.value;render(k)});
 $('valid').addEventListener('input',e=>{S.valid=e.target.value});
